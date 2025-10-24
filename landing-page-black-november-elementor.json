@@ -1,0 +1,942 @@
+{
+  "content": [
+    {
+      "id": "hero-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "gradient",
+        "background_color": "#1a1a2e",
+        "background_color_b": "#16213e",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "80",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "hero-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "hero-headline",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Quebre o Ciclo do Intestino Travado™ e o Loop do Efeito Sanfona™ em 14 Dias",
+                "header_size": "h1",
+                "align": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 48
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                }
+              }
+            },
+            {
+              "id": "hero-subheadline",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Programa Completo Black November: Todos os métodos que já transformaram 10 mil mulheres, reunidos em uma única oferta de R$ 497",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#ffd700",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 24
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4
+                }
+              }
+            },
+            {
+              "id": "hero-benefits",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='text-align: center; color: #e0e0e0; font-size: 20px; line-height: 1.6;'>Desinche de verdade. Intestino funcionando todo dia. Até 5kg eliminados em 2 semanas. Comece 2026 na sua melhor versão.</p>",
+                "text_color": "#e0e0e0"
+              }
+            },
+            {
+              "id": "hero-cta",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Garantir Minha Vaga na Black November — Apenas 13 Restantes",
+                "align": "center",
+                "size": "lg",
+                "button_background_color": "#ff4757",
+                "button_text_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "typography_font_weight": "700",
+                "button_border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "40",
+                  "bottom": "20",
+                  "left": "40"
+                },
+                "hover_animation": "pulse"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problem-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "classic",
+        "background_color": "#f8f9fa",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "problem-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "problem-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Por Que Você Vive Presa no Mesmo Ciclo?",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1a1a2e",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "problem-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='text-align: center; font-size: 18px; line-height: 1.8; color: #333; max-width: 800px; margin: 0 auto;'>Você já percebeu: não importa o que tente, o inchaço volta. O intestino trava. O peso sobe e desce sem parar.</p><p style='text-align: center; font-size: 18px; line-height: 1.8; color: #333; max-width: 800px; margin: 20px auto;'><strong>Isso acontece porque você está atacando o sintoma, não a causa.</strong></p><p style='text-align: center; font-size: 18px; line-height: 1.8; color: #333; max-width: 800px; margin: 20px auto;'>Quando o intestino trava, o corpo inteiro para. É por isso que você pode comer pouco e ainda assim não emagrece. É por isso que qualquer \"deslize\" faz tudo voltar.</p><p style='text-align: center; font-size: 20px; line-height: 1.8; color: #ff4757; max-width: 800px; margin: 30px auto; font-weight: 600;'>Mas aqui está a verdade: seu corpo não está contra você. Ele só está pedindo o equilíbrio que nunca recebeu.</p><p style='text-align: center; font-size: 20px; line-height: 1.8; color: #1a1a2e; max-width: 800px; margin: 20px auto; font-weight: 600;'>E quando você dá isso a ele, tudo muda.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solution-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "gradient",
+        "background_color": "#16213e",
+        "background_color_b": "#0f3460",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "solution-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "solution-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Pela Primeira Vez: O Programa Completo que Quebra os Dois Ciclos de Uma Vez",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "solution-intro",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='text-align: center; font-size: 18px; line-height: 1.8; color: #e0e0e0; max-width: 900px; margin: 20px auto;'>Nesta Black November, você tem acesso a todos os programas que já ajudaram mais de 10 mil mulheres a recuperar o controle do próprio corpo.</p><p style='text-align: center; font-size: 20px; line-height: 1.8; color: #ffd700; max-width: 900px; margin: 30px auto; font-weight: 600;'>Não é um produto. Não é um desafio isolado. É o caminho completo: do alívio rápido até a transformação definitiva.</p>"
+              }
+            },
+            {
+              "id": "solution-list",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  {
+                    "text": "Método Intestino Livre™ — O programa completo que restaura seu intestino na raiz do problema",
+                    "icon": {
+                      "value": "fas fa-check-circle",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "Desafio Seca Pança™ — 14 dias para eliminar até 5kg e quebrar o efeito sanfona",
+                    "icon": {
+                      "value": "fas fa-check-circle",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "Código da Liberdade Intestinal — Alívio rápido quando você precisa",
+                    "icon": {
+                      "value": "fas fa-check-circle",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "Guias Práticos Completos — Receitas, probióticos, doces saudáveis",
+                    "icon": {
+                      "value": "fas fa-check-circle",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "Suporte Diário — Grupo privado no WhatsApp, respostas em até 2h",
+                    "icon": {
+                      "value": "fas fa-check-circle",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "icon_color": "#4ecca3",
+                "text_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "space_between": {
+                  "unit": "px",
+                  "size": 20
+                }
+              }
+            },
+            {
+              "id": "solution-footer",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='text-align: center; font-size: 20px; line-height: 1.6; color: #ffd700; max-width: 800px; margin: 30px auto; font-weight: 600;'>Tudo junto. Tudo guiado. Tudo pensado para você seguir no seu ritmo e ver resultado real.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transformation-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "classic",
+        "background_color": "#fff5e6",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "transformation-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "transformation-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "O Destino Que Te Espera:",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1a1a2e",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "transformation-story",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='max-width: 900px; margin: 0 auto; font-size: 18px; line-height: 1.8; color: #333;'><p><strong style='color: #ff4757; font-size: 20px;'>Janeiro de 2026.</strong> Você acorda e vai direto ao banheiro — sem esforço, sem espera.</p><p>Veste aquela calça jeans que estava guardada há 2 anos e ela fecha fácil. Você olha no espelho e vê: perdeu 6cm de cintura. Seu rosto está mais fino. A pele, mais clara.</p><p>Seu marido comenta: <em>\"Você está diferente.\"</em></p><p>Sua filha pede pra tirar foto junto. Você aceita — sem medo, sem vergonha.</p><p style='text-align: center; font-size: 22px; color: #ff4757; font-weight: 700; margin-top: 30px;'>Essa é a vida depois de quebrar o Ciclo do Intestino Travado™ e o Loop do Efeito Sanfona™.</p></div>"
+              }
+            },
+            {
+              "id": "transformation-cta",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Quero Começar Minha Transformação Agora",
+                "align": "center",
+                "size": "lg",
+                "button_background_color": "#ff4757",
+                "button_text_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "typography_font_weight": "700",
+                "button_border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "40",
+                  "bottom": "20",
+                  "left": "40"
+                },
+                "hover_animation": "pulse"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "before-after-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "before-after-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "before-after-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "A Transformação em 14 Dias",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1a1a2e",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "before-after-table",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='max-width: 1000px; margin: 30px auto;'><table style='width: 100%; border-collapse: collapse; box-shadow: 0 4px 12px rgba(0,0,0,0.1);'><thead><tr style='background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);'><th style='padding: 20px; text-align: left; color: #ffffff; font-size: 20px; font-weight: 700; border: none;'>Hoje Você...</th><th style='padding: 20px; text-align: left; color: #ffffff; font-size: 20px; font-weight: 700; border: none;'>Em 14 Dias Você...</th></tr></thead><tbody><tr style='background-color: #f8f9fa;'><td style='padding: 20px; font-size: 17px; color: #666; border-bottom: 1px solid #dee2e6;'>Acorda inchada todo dia</td><td style='padding: 20px; font-size: 17px; color: #2ecc71; font-weight: 600; border-bottom: 1px solid #dee2e6;'>Acorda com a barriga lisa</td></tr><tr style='background-color: #ffffff;'><td style='padding: 20px; font-size: 17px; color: #666; border-bottom: 1px solid #dee2e6;'>Intestino funciona 1x por semana</td><td style='padding: 20px; font-size: 17px; color: #2ecc71; font-weight: 600; border-bottom: 1px solid #dee2e6;'>Intestino funciona naturalmente todo dia</td></tr><tr style='background-color: #f8f9fa;'><td style='padding: 20px; font-size: 17px; color: #666; border-bottom: 1px solid #dee2e6;'>Roupas apertadas, desconforto constante</td><td style='padding: 20px; font-size: 17px; color: #2ecc71; font-weight: 600; border-bottom: 1px solid #dee2e6;'>Roupas folgando, leveza no corpo</td></tr><tr style='background-color: #ffffff;'><td style='padding: 20px; font-size: 17px; color: #666; border-bottom: 1px solid #dee2e6;'>Cansaço às 15h, sem energia</td><td style='padding: 20px; font-size: 17px; color: #2ecc71; font-weight: 600; border-bottom: 1px solid #dee2e6;'>Disposição o dia inteiro</td></tr><tr style='background-color: #f8f9fa;'><td style='padding: 20px; font-size: 17px; color: #666;'>Evita espelhos e fotos</td><td style='padding: 20px; font-size: 17px; color: #2ecc71; font-weight: 600;'>Confiante na própria pele</td></tr></tbody></table></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "authority-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "gradient",
+        "background_color": "#0f3460",
+        "background_color_b": "#16213e",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "authority-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "authority-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Thaís é a Nutricionista e Psicóloga de Confiança das Estrelas",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#ffd700",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "authority-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='text-align: center; color: #ffffff; font-size: 18px; line-height: 1.8; max-width: 900px; margin: 20px auto;'><p><strong style='color: #ffd700;'>Juliana Paes, Letícia Collin, Camila Queiroz</strong> e outras personalidades confiam no trabalho da Thaís.</p><p>Seu método foi destaque na <strong>Globo, Revista Veja Saúde</strong> e principais veículos do país.</p><p style='font-size: 22px; margin-top: 30px; color: #4ecca3; font-weight: 600;'>Mais de 10 mil mulheres já transformaram seus corpos com o Método Intestino Livre™ e o Desafio Seca Pança™.</p></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "testimonials-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "classic",
+        "background_color": "#f8f9fa",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "testimonials-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "testimonials-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Veja o Que Dizem Quem Já Quebrou o Ciclo:",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1a1a2e",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "testimonial-1",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background: #ffffff; padding: 30px; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin: 30px auto; max-width: 900px;'><p style='font-size: 18px; line-height: 1.8; color: #333; font-style: italic;'>\"Eu vivia tomando lactobacilos caros e nada mudava. Com o Método Intestino Livre, em 3 semanas meu corpo desinchou de verdade — perdi 6cm de cintura. Voltei a ter energia às 15h, quando antes eu só queria deitar. Até minha pele clareou.\"</p><p style='margin-top: 20px; font-weight: 700; color: #ff4757; font-size: 16px;'>— Patrícia A., 46 anos, advogada, São Paulo</p></div>"
+              }
+            },
+            {
+              "id": "testimonial-2",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background: #ffffff; padding: 30px; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin: 30px auto; max-width: 900px;'><p style='font-size: 18px; line-height: 1.8; color: #333; font-style: italic;'>\"Perdi 4,8 kg em 14 dias com o Desafio Seca Pança e, pela primeira vez na vida, não recuperei o peso. Entendi como manter. Isso mudou tudo.\"</p><p style='margin-top: 20px; font-weight: 700; color: #ff4757; font-size: 16px;'>— Luciana M., 39 anos, empresária, Rio de Janeiro</p></div>"
+              }
+            },
+            {
+              "id": "testimonial-3",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background: #ffffff; padding: 30px; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin: 30px auto; max-width: 900px;'><p style='font-size: 18px; line-height: 1.8; color: #333; font-style: italic;'>\"Depois da menopausa, achei que nunca mais ia emagrecer. Em 14 dias, já vi diferença. Em 2 meses, perdi 9kg e mantive. Hoje visto 42, usava 46.\"</p><p style='margin-top: 20px; font-weight: 700; color: #ff4757; font-size: 16px;'>— Márcia P., 58 anos, professora, Belo Horizonte</p></div>"
+              }
+            },
+            {
+              "id": "testimonials-cta",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Assista aos Depoimentos em Vídeo",
+                "align": "center",
+                "size": "md",
+                "button_background_color": "#667eea",
+                "button_text_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_font_weight": "600",
+                "button_border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "story-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "story-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "story-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "A Descoberta Que Mudou Tudo",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1a1a2e",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "story-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='max-width: 900px; margin: 0 auto; font-size: 18px; line-height: 1.8; color: #333;'><p>Durante anos, Thaís atendeu mulheres que diziam a mesma coisa: <em>\"Já tentei de tudo e nada resolve.\"</em></p><p>O problema não estava na comida. Estava no corpo delas, que não conseguia processar nada direito.</p><p style='font-weight: 600; color: #ff4757; font-size: 20px; margin: 30px 0;'>Foi aí que ela criou um método que ataca a raiz: restaurar o equilíbrio intestinal de dentro pra fora.</p><p>Os resultados começaram a aparecer. Mulheres que viviam inchadas há anos desincham em semanas. Outras que não conseguiam emagrecer perderam 5, 7, 10kg — e mantiveram.</p><p style='text-align: center; font-weight: 700; color: #1a1a2e; font-size: 22px; margin-top: 30px;'>Hoje, mais de 10 mil mulheres já provaram: quando você trata o corpo de dentro pra fora, tudo muda.</p></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modules-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "gradient",
+        "background_color": "#667eea",
+        "background_color_b": "#764ba2",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "modules-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "modules-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "O Programa Completo Black November — Tudo em Um Único Pacote",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "module-1",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); padding: 30px; border-radius: 15px; margin: 20px auto; max-width: 900px; border: 2px solid rgba(255,255,255,0.2);'><h3 style='color: #ffd700; font-size: 24px; font-weight: 700; margin-bottom: 15px;'>✅ PASSO 1: Restauração Intestinal Completa</h3><p style='color: #ffffff; font-size: 18px; line-height: 1.7;'>Siga 4 passos simples que fazem seu intestino funcionar sozinho todos os dias — sem depender de remédio, chá ou qualquer produto.</p></div>"
+              }
+            },
+            {
+              "id": "module-2",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); padding: 30px; border-radius: 15px; margin: 20px auto; max-width: 900px; border: 2px solid rgba(255,255,255,0.2);'><h3 style='color: #ffd700; font-size: 24px; font-weight: 700; margin-bottom: 15px;'>✅ PASSO 2: Plano Alimentar de 14 Dias</h3><p style='color: #ffffff; font-size: 18px; line-height: 1.7;'>Cardápios prontos para cada dia. Você não precisa adivinhar o que comer. Basta seguir e ver seu corpo desinchar enquanto elimina até 5kg.</p></div>"
+              }
+            },
+            {
+              "id": "module-3",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); padding: 30px; border-radius: 15px; margin: 20px auto; max-width: 900px; border: 2px solid rgba(255,255,255,0.2);'><h3 style='color: #ffd700; font-size: 24px; font-weight: 700; margin-bottom: 15px;'>✅ PASSO 3: Guias e Receitas para Manter o Resultado</h3><p style='color: #ffffff; font-size: 18px; line-height: 1.7;'>Receitas emagrecedoras, doces que fazem bem pro intestino, guia completo de probióticos. Tudo para você manter seu corpo leve depois dos 14 dias.</p></div>"
+              }
+            },
+            {
+              "id": "module-4",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); padding: 30px; border-radius: 15px; margin: 20px auto; max-width: 900px; border: 2px solid rgba(255,255,255,0.2);'><h3 style='color: #ffd700; font-size: 24px; font-weight: 700; margin-bottom: 15px;'>✅ PASSO 4: Suporte Diário no WhatsApp</h3><p style='color: #ffffff; font-size: 18px; line-height: 1.7;'>Grupo privado de segunda a sexta, das 9h às 18h. Você envia sua dúvida e recebe resposta em até 2 horas. Nunca vai ficar sem saber o que fazer.</p></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "offer-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "classic",
+        "background_color": "#1a1a2e",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "offer-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "offer-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Seu Investimento para Começar 2026 na Sua Melhor Versão",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#ffd700",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "offer-urgency",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='text-align: center; margin: 30px auto;'><p style='color: #ff4757; font-size: 22px; font-weight: 700;'>Apenas 50 vagas disponíveis na Black November.</p><p style='color: #ffffff; font-size: 20px; margin-top: 10px;'>37 já foram preenchidas. <span style='color: #ff4757; font-weight: 700;'>Restam apenas 13.</span></p></div>"
+              }
+            },
+            {
+              "id": "offer-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 40px; border-radius: 20px; max-width: 800px; margin: 30px auto; box-shadow: 0 8px 24px rgba(0,0,0,0.3);'><h3 style='color: #ffffff; font-size: 28px; font-weight: 700; text-align: center; margin-bottom: 30px;'>Programa Completo Black November</h3><ul style='list-style: none; padding: 0; color: #ffffff; font-size: 18px; line-height: 2;'><li style='margin-bottom: 15px;'>✅ Método Intestino Livre™ <span style='float: right; color: #ffd700;'>(valor R$ 997)</span></li><li style='margin-bottom: 15px;'>✅ Desafio Seca Pança™ <span style='float: right; color: #ffd700;'>(valor R$ 147)</span></li><li style='margin-bottom: 15px;'>✅ Guia Seca Pança Completo <span style='float: right; color: #ffd700;'>(valor R$ 38)</span></li><li style='margin-bottom: 15px;'>✅ Doces que Fazem Bem pro Intestino <span style='float: right; color: #ffd700;'>(valor R$ 28)</span></li><li style='margin-bottom: 15px;'>✅ Suporte Diário no WhatsApp</li></ul><div style='border-top: 2px dashed rgba(255,255,255,0.3); margin: 30px 0; padding-top: 30px;'><p style='color: #ffffff; font-size: 20px; text-align: center;'>Valor total se comprado separado: <span style='text-decoration: line-through;'>R$ 1.210</span></p><p style='color: #ffd700; font-size: 32px; font-weight: 700; text-align: center; margin-top: 20px;'>Hoje: R$ 497</p><p style='color: #4ecca3; font-size: 18px; text-align: center; margin-top: 10px;'>12x de R$ 48,52 no cartão</p><p style='color: #ffffff; font-size: 20px; text-align: center; margin-top: 10px;'>À vista: <span style='color: #ffd700; font-weight: 700;'>R$ 450</span></p></div></div>"
+              }
+            },
+            {
+              "id": "offer-cta",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Garantir Minha Vaga por R$ 497 — Apenas 13 Restantes",
+                "align": "center",
+                "size": "lg",
+                "button_background_color": "#ff4757",
+                "button_text_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 22
+                },
+                "typography_font_weight": "700",
+                "button_border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "25",
+                  "right": "50",
+                  "bottom": "25",
+                  "left": "50"
+                },
+                "hover_animation": "pulse"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guarantee-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "classic",
+        "background_color": "#f8f9fa",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "guarantee-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "guarantee-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Garantia de 7 Dias: Veja o Resultado ou Seu Dinheiro de Volta",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1a1a2e",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "guarantee-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='max-width: 800px; margin: 30px auto; text-align: center;'><p style='font-size: 20px; line-height: 1.8; color: #333; margin-bottom: 20px;'>Siga o plano por apenas 7 dias.</p><p style='font-size: 20px; line-height: 1.8; color: #333; margin-bottom: 20px;'>Se na primeira semana você não acordar menos inchada, com o intestino funcionando melhor e mais energia no corpo, envie um email e devolvemos 100% do investimento.</p><p style='font-size: 20px; line-height: 1.8; color: #ff4757; font-weight: 700; margin-top: 30px;'>Sem perguntas. Sem burocracia.</p><p style='font-size: 22px; line-height: 1.8; color: #1a1a2e; font-weight: 700; margin-top: 20px;'>Eu assumo todo o risco. Você só precisa dar o primeiro passo.</p></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closing-section",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "background_background": "gradient",
+        "background_color": "#16213e",
+        "background_color_b": "#0f3460",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "80",
+          "left": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "closing-column",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "closing-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Esta é a Única Vez no Ano Que Você Pode Ter Tudo Isso Junto",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#ffd700",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "closing-urgency",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='text-align: center; margin: 30px auto;'><p style='color: #ff4757; font-size: 28px; font-weight: 700;'>A Black November acaba em 6 dias.</p><p style='color: #ffffff; font-size: 20px; margin-top: 15px;'>Depois disso, os programas voltam ao preço normal e não vão estar mais empacotados assim.</p><p style='color: #4ecca3; font-size: 22px; font-weight: 600; margin-top: 15px;'>Se você quer começar 2026 diferente, essa é a sua janela.</p></div>"
+              }
+            },
+            {
+              "id": "closing-reflection",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='max-width: 900px; margin: 40px auto; font-size: 20px; line-height: 1.8; color: #e0e0e0;'><p style='margin-bottom: 20px;'>Pensa comigo:</p><p style='color: #ffffff; font-size: 22px; font-weight: 600; margin: 30px 0;'>Se você não agir agora, nada muda.</p><p>Você vai passar mais um dezembro inchada, desconfortável, evitando fotos.</p><p>Vai entrar em 2026 com as mesmas promessas de sempre... e o mesmo corpo de sempre.</p><p style='color: #4ecca3; font-size: 24px; font-weight: 700; margin: 40px 0; text-align: center;'>Ou você pode decidir hoje quebrar o ciclo.</p><p>Ter o método completo. O passo a passo guiado. O suporte que você nunca teve.</p><p>Tudo reunido. Tudo com desconto que só existe agora.</p><p style='color: #ffd700; font-size: 26px; font-weight: 700; margin-top: 40px; text-align: center;'>A pergunta é: você vai deixar mais um ano passar... ou vai começar sua transformação hoje?</p></div>"
+              }
+            },
+            {
+              "id": "closing-cta",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Sim, Quero Quebrar o Ciclo Agora — Garantir Vaga",
+                "align": "center",
+                "size": "lg",
+                "button_background_color": "#ff4757",
+                "button_text_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 22
+                },
+                "typography_font_weight": "700",
+                "button_border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "25",
+                  "right": "50",
+                  "bottom": "25",
+                  "left": "50"
+                },
+                "hover_animation": "pulse"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes",
+    "page_layout": "elementor_canvas"
+  },
+  "version": "3.18.0",
+  "title": "Landing Page Black November - Programa Intestino Livre",
+  "type": "page"
+}
